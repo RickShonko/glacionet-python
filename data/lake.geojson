@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Glacial Meltwater Lake",
+        "type": "Lake",
+        "volume_m3": 2400000,
+        "depth_m": 45,
+        "risk": "Critical"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [75.495, 35.985],
+            [75.505, 35.985],
+            [75.508, 35.992],
+            [75.505, 35.998],
+            [75.495, 35.998],
+            [75.492, 35.992],
+            [75.495, 35.985]
+          ]
+        ]
+      }
+    }
+  ]
+}

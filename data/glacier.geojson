@@ -1,0 +1,31 @@
+
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hindu Kush Glacier",
+        "type": "Glacier",
+        "area_km2": 48.3,
+        "elevation_m": 4200,
+        "risk": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [75.48, 35.98],
+            [75.52, 35.98],
+            [75.53, 36.00],
+            [75.52, 36.02],
+            [75.49, 36.03],
+            [75.47, 36.02],
+            [75.46, 36.00],
+            [75.48, 35.98]
+          ]
+        ]
+      }
+    }
+  ]
+}
