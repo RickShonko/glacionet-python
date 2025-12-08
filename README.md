@@ -13,6 +13,8 @@
 
 </div>
 
+Presentation Link: [Google-Presentation](https://docs.google.com/presentation/d/14v6SwFufUixI89wTjvIxIF60QC2EcPvz/edit?usp=sharing&ouid=113265533419087485102&rtpof=true&sd=true)
+
 ---
 
 ## 🌍 The Problem
@@ -397,7 +399,7 @@ git push origin feature/amazing-feature
 **Built for:** SNOW FEST Hackathon 2025  
 **Track:** Sustainability & Climate Tech | AI & Machine Learning  
 **Theme:** Snow/Ice-focused Innovation  
-**Timeline:** 48 hours
+**Timeline:** 4 days
 
 ### Why GlacioNet?
 - ❄️ **Perfect thematic fit** - Directly addresses snow/ice dynamics
