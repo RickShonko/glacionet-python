@@ -442,7 +442,7 @@ furnished to do so, subject to the following conditions:
 
 - **Email:** moitalel.dev@gmail.com
 - **Twitter:** [@GlacioNet](https://twitter.com/glacionet)
-- **Website:** [www.glacionet.org](https://www.glacionet.org)
+- **Website:** [www.glacionet.org](https://rickshonko.github.io/eric-shonko/)
 - **Issues:** [GitHub Issues](https://github.com/yourusername/glacionet/issues)
 
 ---
