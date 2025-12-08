@@ -37,11 +37,12 @@ st.markdown("""
         margin-bottom: 2rem;
     }
     .alert-box {
-        background-color: #fff3e0;
+        background-color: #ffecb3;
         border-left: 4px solid #ff6f00;
         padding: 15px;
         border-radius: 5px;
         margin: 20px 0;
+        color: #b71c1c;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -247,7 +248,7 @@ st.info("👈 **Explore the platform:** Use the navigation menu to view detailed
 st.markdown("---")
 st.markdown("""
 <div style='text-align: center; color: #666;'>
-    <p>GlacioNet v1.0 | Built for Climate Action Hackathon 2024</p>
+    <p>GlacioNet v1.0 | Built for SnowFest Hackathon 2025</p>
     <p>Data simulated for demonstration purposes | Real-time integration available</p>
 </div>
 """, unsafe_allow_html=True)
