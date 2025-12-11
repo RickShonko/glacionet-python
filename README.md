@@ -9,7 +9,7 @@
 
 **Real-time glacier monitoring and AI-powered meltwater forecasting for climate resilience**
 
-[Live Demo](#-live-demo) • [Features](#-features) • [Installation](#-installation) • [Documentation](#-documentation) • [Roadmap](#-roadmap)
+[Live Demo](https://glacionet.streamlit.app/) • [Features](#-features) • [Installation](#-installation) • [Documentation](#-documentation) • [Roadmap](#-roadmap)
 
 </div>
 
